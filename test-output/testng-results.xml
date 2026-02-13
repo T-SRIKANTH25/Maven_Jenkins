@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-01-07T20:23:20 IST" name="Suite" finished-at="2025-01-07T20:24:33 IST" duration-ms="73256">
+    <groups>
+    </groups>
+    <test started-at="2025-01-07T20:23:20 IST" name="Test" finished-at="2025-01-07T20:24:33 IST" duration-ms="73256">
+      <class name="MavenJenkins_Pkg.JenkinsThreeTest">
+        <test-method signature="mjThree()[pri:0, instance:MavenJenkins_Pkg.JenkinsThreeTest@7cc0cdad]" started-at="2025-01-07T20:23:20 IST" name="mjThree" finished-at="2025-01-07T20:23:20 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mjThree -->
+      </class> <!-- MavenJenkins_Pkg.JenkinsThreeTest -->
+      <class name="MavenJenkins_Pkg.JenkinsOneTest">
+        <test-method signature="mjOne()[pri:0, instance:MavenJenkins_Pkg.JenkinsOneTest@1aafa419]" started-at="2025-01-07T20:24:33 IST" name="mjOne" finished-at="2025-01-07T20:24:33 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mjOne -->
+      </class> <!-- MavenJenkins_Pkg.JenkinsOneTest -->
+      <class name="MavenJenkins_Pkg.JenkinsTest">
+        <test-method signature="mJen()[pri:0, instance:MavenJenkins_Pkg.JenkinsTest@a1153bc]" started-at="2025-01-07T20:23:20 IST" name="mJen" finished-at="2025-01-07T20:24:33 IST" duration-ms="73125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mJen -->
+      </class> <!-- MavenJenkins_Pkg.JenkinsTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
